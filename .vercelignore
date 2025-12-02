@@ -1,0 +1,15 @@
+# 不上传到Vercel的文件
+.env.local
+.env
+node_modules
+.next
+.git
+*.log
+.DS_Store
+.vscode
+.idea
+
+# 文档（可选）
+MONGODB_SETUP.md
+PROJECT_STATUS.md
+FINAL_REPORT.md
