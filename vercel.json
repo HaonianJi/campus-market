@@ -3,11 +3,5 @@
   "devCommand": "npm run dev",
   "installCommand": "npm install",
   "framework": "nextjs",
-  "regions": ["hkg1"],
-  "env": {
-    "MONGODB_URI": "@mongodb_uri",
-    "JWT_SECRET": "@jwt_secret",
-    "SILICONFLOW_API_KEY": "@siliconflow_api_key",
-    "NEXT_PUBLIC_APP_URL": "@next_public_app_url"
-  }
+  "regions": ["hkg1"]
 }
